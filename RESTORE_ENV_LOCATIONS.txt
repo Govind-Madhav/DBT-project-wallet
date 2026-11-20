@@ -1,0 +1,10 @@
+﻿Repository: DBT-project-wallet
+Source folder: E:\My projects\DBT project wallet
+Date: 2026-11-20 21:37:31
+
+Environment and credential files (restore to this exact repository-relative path):
+
+- .env
+- .env.example
+
+Each path is relative to this repository root.
